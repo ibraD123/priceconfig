@@ -1,0 +1,701 @@
+{
+  "products": [
+    {
+      "id": "6f9fa841-1d39-4fa7-b248-4094b2a77ca4",
+      "name": "Георгий Победоносец 50 руб. (7,78 г)",
+      "category": "gold_coins",
+      "sku": null,
+      "our_price": 112500,
+      "currency": "RUB",
+      "is_active": true,
+      "our_url": "https://coins.tsbnk.ru/katalog/zoloto/investitsionnaya-rossiyskaya-moneta-georgiy-pobedonosets-2026-zoloto-50-rubley-999-proby-7-78-gr-1-4/",
+      "our_css_selector": null,
+      "competitor_urls": [
+        {
+          "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+          "url": "https://coins.rshb.ru/p/5216-0060с/pobedonosec-spmd-50-rub-zoloto-999-00-7-78-ac"
+        },
+        {
+          "competitor_id": "15f128e5-6baa-4e69-99a9-d78a0cf199e1",
+          "url": ""
+        },
+        {
+          "competitor_id": "573a4d5d-0355-47fe-b3c3-ccf619c4e6d6",
+          "url": "https://metal.uralsib.ru/coin/18432"
+        },
+        {
+          "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+          "url": "https://www.lanta.ru/metals/coins/#!coinpopup=27123"
+        }
+      ],
+      "created_date": "2026-03-17T12:52:36.258Z",
+      "updated_date": "2026-03-17T12:52:49.607Z"
+    },
+    {
+      "id": "6764e120-5155-481a-a744-ccaf656c3ca5",
+      "name": "Георгий Победоносец 100 руб. (15,55 г)",
+      "category": "gold_coins",
+      "sku": null,
+      "our_price": 222000,
+      "currency": "RUB",
+      "is_active": true,
+      "our_url": "https://coins.tsbnk.ru/katalog/zoloto/rossiyskaya-investitsionnaya-moneta-georgiy-pobedonosets-2025-zoloto-100-rubley-15-55-gr-1-4-oz-sert/",
+      "our_css_selector": null,
+      "competitor_urls": [
+        {
+          "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+          "url": "https://coins.rshb.ru/p/5217-0048м/pobedonosec-mmd-100-rub-zoloto-999-00-15-55-ac"
+        },
+        {
+          "competitor_id": "15f128e5-6baa-4e69-99a9-d78a0cf199e1",
+          "url": ""
+        },
+        {
+          "competitor_id": "573a4d5d-0355-47fe-b3c3-ccf619c4e6d6",
+          "url": "https://metal.uralsib.ru/coin/18692"
+        },
+        {
+          "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+          "url": "https://www.lanta.ru/metals/coins/#!coinpopup=71720"
+        }
+      ],
+      "created_date": "2026-03-17T12:52:36.260Z",
+      "updated_date": "2026-03-17T12:52:49.525Z"
+    },
+    {
+      "id": "020ccc20-ae95-42c7-861b-b5d685ac9bed",
+      "name": "Георгий Победоносец 200 руб. (31,10 г)",
+      "category": "gold_coins",
+      "sku": null,
+      "our_price": 442000,
+      "currency": "RUB",
+      "is_active": true,
+      "our_url": "https://coins.tsbnk.ru/katalog/zoloto/rossiyskaya-investitsionnaya-moneta-georgiy-pobedonosets-2025-zoloto-200-rubley-31-10-gr-1-oz/",
+      "our_css_selector": null,
+      "competitor_urls": [
+        {
+          "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+          "url": "https://coins.rshb.ru/p/5219-0033с/pobedonosec-spmd-200-rub-zoloto-999-00-31-10-ac"
+        },
+        {
+          "competitor_id": "15f128e5-6baa-4e69-99a9-d78a0cf199e1",
+          "url": ""
+        },
+        {
+          "competitor_id": "573a4d5d-0355-47fe-b3c3-ccf619c4e6d6",
+          "url": "https://metal.uralsib.ru/coin/19052"
+        },
+        {
+          "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+          "url": "https://www.lanta.ru/metals/coins/#!coinpopup=69916"
+        }
+      ],
+      "created_date": "2026-03-17T12:52:36.260Z",
+      "updated_date": "2026-03-17T12:52:50.035Z"
+    },
+    {
+      "id": "8b955aa3-e8b1-4659-9b41-6eae5738ecdf",
+      "name": "Георгий Победоносец 3 руб. серебро (31,10 г)",
+      "category": "silver_coins",
+      "sku": null,
+      "our_price": 9200,
+      "currency": "RUB",
+      "is_active": true,
+      "our_url": "https://coins.tsbnk.ru/katalog/investitsionnye/investitsionnaya-rossiyskaya-moneta-georgiy-pobedonosets-mmd-spmd-3-rublya-serebro-999-proby-31-1-gr/",
+      "our_css_selector": null,
+      "competitor_urls": [
+        {
+          "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+          "url": "https://coins.rshb.ru/p/5111-0178/georgij-pobedonosec-3-rublja-serebro-31-10-ac"
+        },
+        {
+          "competitor_id": "15f128e5-6baa-4e69-99a9-d78a0cf199e1",
+          "url": ""
+        },
+        {
+          "competitor_id": "573a4d5d-0355-47fe-b3c3-ccf619c4e6d6",
+          "url": "https://metal.uralsib.ru/coin/17142"
+        },
+        {
+          "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+          "url": "https://www.lanta.ru/metals/coins/#!coinpopup=27413"
+        }
+      ],
+      "created_date": "2026-03-17T12:52:36.260Z",
+      "updated_date": "2026-03-17T12:52:49.565Z"
+    },
+    {
+      "id": "fa4a74de-cf37-4ea8-b58f-483ff3700fef",
+      "name": "Золотой слиток 1 г",
+      "category": "gold_bars",
+      "sku": null,
+      "our_price": 15322,
+      "currency": "RUB",
+      "is_active": true,
+      "our_url": "https://coins.tsbnk.ru/katalog/slitki/zolotoy-slitok-999-9-proby-1-gr-rossiya/",
+      "our_css_selector": null,
+      "competitor_urls": [
+        {
+          "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+          "url": "https://coins.rshb.ru/ingots/p/gold-ingot-1/zolotoj-slitok-1-g"
+        },
+        {
+          "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+          "url": "https://www.lanta.ru/metals/catalog/?lantaGrams=1"
+        },
+        {
+          "competitor_id": "4ef2a0a0-8850-40de-871f-cb2083efaeea",
+          "url": "https://sovcombank.ru/investments/metal?grams=1"
+        }
+      ],
+      "created_date": "2026-03-17T12:52:36.260Z",
+      "updated_date": "2026-03-17T12:52:49.979Z"
+    },
+    {
+      "id": "34d2e7d5-9926-4d86-84d0-ebf828ff076c",
+      "name": "Золотой слиток 5 г",
+      "category": "gold_bars",
+      "sku": null,
+      "our_price": 69405,
+      "currency": "RUB",
+      "is_active": true,
+      "our_url": "https://coins.tsbnk.ru/katalog/slitki/zolotoy-slitok-999-9-proby-5-gr-rossiya/",
+      "our_css_selector": null,
+      "competitor_urls": [
+        {
+          "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+          "url": "https://coins.rshb.ru/ingots/p/gold-ingot-5/zolotoj-slitok-5-g"
+        },
+        {
+          "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+          "url": "https://www.lanta.ru/metals/catalog/?lantaGrams=5"
+        },
+        {
+          "competitor_id": "4ef2a0a0-8850-40de-871f-cb2083efaeea",
+          "url": "https://sovcombank.ru/investments/metal?grams=5"
+        }
+      ],
+      "created_date": "2026-03-17T12:52:36.260Z",
+      "updated_date": "2026-03-17T12:52:49.989Z"
+    },
+    {
+      "id": "97a4474b-a28e-430a-90ba-eb64318dc3f4",
+      "name": "Золотой слиток 10 г",
+      "category": "gold_bars",
+      "sku": null,
+      "our_price": 137500,
+      "currency": "RUB",
+      "is_active": true,
+      "our_url": "https://coins.tsbnk.ru/katalog/slitki/zolotoy-slitok-999-9-proby-10-gr-rossiya/",
+      "our_css_selector": null,
+      "competitor_urls": [
+        {
+          "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+          "url": "https://coins.rshb.ru/ingots/p/gold-ingot-10/zolotoj-slitok-10-g"
+        },
+        {
+          "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+          "url": "https://www.lanta.ru/metals/catalog/?lantaGrams=10"
+        },
+        {
+          "competitor_id": "4ef2a0a0-8850-40de-871f-cb2083efaeea",
+          "url": "https://sovcombank.ru/investments/metal?grams=10"
+        }
+      ],
+      "created_date": "2026-03-17T12:52:36.260Z",
+      "updated_date": "2026-03-17T12:52:49.630Z"
+    },
+    {
+      "id": "2c8a6749-ffcc-44fe-a62f-e2d7c27401a3",
+      "name": "Золотой слиток 20 г",
+      "category": "gold_bars",
+      "sku": null,
+      "our_price": 272380,
+      "currency": "RUB",
+      "is_active": true,
+      "our_url": "https://coins.tsbnk.ru/katalog/slitki/zolotoy-slitok-999-9-proby-20-gr-rossiya/",
+      "our_css_selector": null,
+      "competitor_urls": [
+        {
+          "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+          "url": "https://coins.rshb.ru/ingots/p/gold-ingot-20/zolotoj-slitok-20-g"
+        },
+        {
+          "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+          "url": "https://www.lanta.ru/metals/catalog/?lantaGrams=20"
+        },
+        {
+          "competitor_id": "4ef2a0a0-8850-40de-871f-cb2083efaeea",
+          "url": "https://sovcombank.ru/investments/metal?grams=20"
+        }
+      ],
+      "created_date": "2026-03-17T12:52:36.260Z",
+      "updated_date": "2026-03-17T12:52:49.956Z"
+    },
+    {
+      "id": "8a881064-2196-4c92-b8a1-ae63721ba8b8",
+      "name": "Золотой слиток 50 г",
+      "category": "gold_bars",
+      "sku": null,
+      "our_price": 674400,
+      "currency": "RUB",
+      "is_active": true,
+      "our_url": "https://coins.tsbnk.ru/katalog/zoloto/zolotoy-slitok-999-9-proby-50-gr-rossiya/",
+      "our_css_selector": null,
+      "competitor_urls": [
+        {
+          "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+          "url": "https://coins.rshb.ru/ingots/p/gold-ingot-50/zolotoj-slitok-50-g"
+        },
+        {
+          "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+          "url": "https://www.lanta.ru/metals/catalog/?lantaGrams=50"
+        },
+        {
+          "competitor_id": "4ef2a0a0-8850-40de-871f-cb2083efaeea",
+          "url": "https://sovcombank.ru/investments/metal?grams=50"
+        }
+      ],
+      "created_date": "2026-03-17T12:52:36.260Z",
+      "updated_date": "2026-03-17T12:52:50.004Z"
+    },
+    {
+      "id": "47040809-521c-414c-890d-557463d0c4ad",
+      "name": "Золотой слиток 100 г",
+      "category": "gold_bars",
+      "sku": null,
+      "our_price": 1342200,
+      "currency": "RUB",
+      "is_active": true,
+      "our_url": "https://coins.tsbnk.ru/katalog/slitki/zolotoy-slitok-999-9-proby-100-gr-rossiya/",
+      "our_css_selector": null,
+      "competitor_urls": [
+        {
+          "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+          "url": "https://coins.rshb.ru/ingots/p/gold-ingot-100/zolotoj-slitok-100-g"
+        },
+        {
+          "competitor_id": "573a4d5d-0355-47fe-b3c3-ccf619c4e6d6",
+          "url": "https://metal.uralsib.ru/ingot/2"
+        },
+        {
+          "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+          "url": "https://www.lanta.ru/metals/catalog/?lantaGrams=100"
+        },
+        {
+          "competitor_id": "4ef2a0a0-8850-40de-871f-cb2083efaeea",
+          "url": "https://sovcombank.ru/investments/metal?grams=100"
+        }
+      ],
+      "created_date": "2026-03-17T12:52:36.260Z",
+      "updated_date": "2026-03-17T12:52:49.644Z"
+    },
+    {
+      "id": "2438efb1-7981-4be5-99eb-4179f590b399",
+      "name": "Золотой слиток 250 г",
+      "category": "gold_bars",
+      "sku": null,
+      "our_price": 3347500,
+      "currency": "RUB",
+      "is_active": true,
+      "our_url": "https://coins.tsbnk.ru/katalog/slitki/zolotoy-slitok-999-9-proby-250-gr-rossiya/",
+      "our_css_selector": null,
+      "competitor_urls": [
+        {
+          "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+          "url": "https://coins.rshb.ru/ingots/p/gold-ingot-250/zolotoj-slitok-250-g"
+        },
+        {
+          "competitor_id": "573a4d5d-0355-47fe-b3c3-ccf619c4e6d6",
+          "url": "https://metal.uralsib.ru/ingot/12"
+        },
+        {
+          "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+          "url": "https://www.lanta.ru/metals/catalog/?lantaGrams=250"
+        },
+        {
+          "competitor_id": "4ef2a0a0-8850-40de-871f-cb2083efaeea",
+          "url": "https://sovcombank.ru/investments/metal?grams=250"
+        }
+      ],
+      "created_date": "2026-03-17T12:52:36.260Z",
+      "updated_date": "2026-03-17T12:52:49.543Z"
+    },
+    {
+      "id": "eecf576c-44b5-418f-a088-c1586dd553e4",
+      "name": "Золотой слиток 500 г",
+      "category": "gold_bars",
+      "sku": null,
+      "our_price": 6690000,
+      "currency": "RUB",
+      "is_active": true,
+      "our_url": "https://coins.tsbnk.ru/katalog/slitki/zolotoy-slitok-999-9-proby-500-gr-rossiya/",
+      "our_css_selector": null,
+      "competitor_urls": [
+        {
+          "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+          "url": "https://coins.rshb.ru/ingots/p/gold-ingot-500/zolotoj-slitok-500-g"
+        },
+        {
+          "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+          "url": "https://www.lanta.ru/metals/catalog/?lantaGrams=500"
+        },
+        {
+          "competitor_id": "4ef2a0a0-8850-40de-871f-cb2083efaeea",
+          "url": "https://sovcombank.ru/investments/metal?grams=500"
+        }
+      ],
+      "created_date": "2026-03-17T12:52:36.260Z",
+      "updated_date": "2026-03-17T12:52:49.505Z"
+    },
+    {
+      "id": "e1df1e0e-e63b-46aa-9329-c46f3eafc962",
+      "name": "Золотой слиток 1000 г",
+      "category": "gold_bars",
+      "sku": null,
+      "our_price": 13318668,
+      "currency": "RUB",
+      "is_active": true,
+      "our_url": "https://coins.tsbnk.ru/katalog/zoloto/zolotoy-slitok-999-9-proby-1000-gr-rossiya/",
+      "our_css_selector": null,
+      "competitor_urls": [
+        {
+          "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+          "url": "https://coins.rshb.ru/ingots/p/gold-ingot-1000/zolotoj-slitok-1-kg"
+        },
+        {
+          "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+          "url": "https://www.lanta.ru/metals/catalog/?lantaGrams=1000"
+        },
+        {
+          "competitor_id": "4ef2a0a0-8850-40de-871f-cb2083efaeea",
+          "url": "https://sovcombank.ru/investments/metal?grams=1000"
+        }
+      ],
+      "created_date": "2026-03-17T12:52:36.260Z",
+      "updated_date": "2026-03-17T12:52:49.819Z"
+    }
+  ],
+  "competitors": [
+    {
+      "id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+      "name": "Россельхозбанк",
+      "website": "https://coins.rshb.ru",
+      "created_date": "2026-03-17T12:52:36.260Z"
+    },
+    {
+      "id": "15f128e5-6baa-4e69-99a9-d78a0cf199e1",
+      "name": "Золотой Инвест Клуб",
+      "website": "https://www.zolotoy-club.ru",
+      "created_date": "2026-03-17T12:52:36.260Z"
+    },
+    {
+      "id": "573a4d5d-0355-47fe-b3c3-ccf619c4e6d6",
+      "name": "УралСиб",
+      "website": "https://metal.uralsib.ru",
+      "created_date": "2026-03-17T12:52:36.260Z"
+    },
+    {
+      "id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+      "name": "Ланта-Банк",
+      "website": "https://www.lanta.ru",
+      "created_date": "2026-03-17T12:52:36.260Z"
+    },
+    {
+      "id": "4ef2a0a0-8850-40de-871f-cb2083efaeea",
+      "name": "Совкомбанк",
+      "website": "https://sovcombank.ru",
+      "created_date": "2026-03-17T12:52:36.260Z"
+    }
+  ],
+  "price_records": [
+    {
+      "id": "57d19e04-55ac-43be-8359-2dc01d27c8e0",
+      "product_id": "6f9fa841-1d39-4fa7-b248-4094b2a77ca4",
+      "competitor_id": "15f128e5-6baa-4e69-99a9-d78a0cf199e1",
+      "price": 111800,
+      "currency": "RUB",
+      "source_url": "https://www.zolotoy-club.ru/",
+      "created_date": "2026-03-17T12:52:49.700Z"
+    },
+    {
+      "id": "43514073-ba00-4a85-a897-c99a645c150e",
+      "product_id": "6764e120-5155-481a-a744-ccaf656c3ca5",
+      "competitor_id": "15f128e5-6baa-4e69-99a9-d78a0cf199e1",
+      "price": 216700,
+      "currency": "RUB",
+      "source_url": "https://www.zolotoy-club.ru/",
+      "created_date": "2026-03-17T12:52:49.700Z"
+    },
+    {
+      "id": "6be90310-d52d-47a6-bddd-a48fad9455c7",
+      "product_id": "020ccc20-ae95-42c7-861b-b5d685ac9bed",
+      "competitor_id": "15f128e5-6baa-4e69-99a9-d78a0cf199e1",
+      "price": 431900,
+      "currency": "RUB",
+      "source_url": "https://www.zolotoy-club.ru/",
+      "created_date": "2026-03-17T12:52:49.700Z"
+    },
+    {
+      "id": "b43ac702-322b-4134-9006-dcc5754df301",
+      "product_id": "8b955aa3-e8b1-4659-9b41-6eae5738ecdf",
+      "competitor_id": "15f128e5-6baa-4e69-99a9-d78a0cf199e1",
+      "price": 9090,
+      "currency": "RUB",
+      "source_url": "https://www.zolotoy-club.ru/",
+      "created_date": "2026-03-17T12:52:49.700Z"
+    },
+    {
+      "id": "2c885395-3d6b-4bf3-aa51-bb688a28602d",
+      "product_id": "2438efb1-7981-4be5-99eb-4179f590b399",
+      "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+      "price": 3330470,
+      "currency": "RUB",
+      "source_url": "https://coins.rshb.ru/ingots/p/gold-ingot-250/zolotoj-slitok-250-g",
+      "created_date": "2026-03-17T12:52:51.302Z"
+    },
+    {
+      "id": "1222adb0-02aa-4e91-8cc8-39d5a06956b8",
+      "product_id": "8b955aa3-e8b1-4659-9b41-6eae5738ecdf",
+      "competitor_id": "573a4d5d-0355-47fe-b3c3-ccf619c4e6d6",
+      "price": 9250,
+      "currency": "RUB",
+      "source_url": "https://metal.uralsib.ru/coin/17142",
+      "created_date": "2026-03-17T12:52:51.595Z"
+    },
+    {
+      "id": "ecd6ca55-eb22-445e-96af-d4b51bcc5ab5",
+      "product_id": "97a4474b-a28e-430a-90ba-eb64318dc3f4",
+      "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+      "price": 139790,
+      "currency": "RUB",
+      "source_url": "https://coins.rshb.ru/ingots/p/gold-ingot-10/zolotoj-slitok-10-g",
+      "created_date": "2026-03-17T12:52:51.928Z"
+    },
+    {
+      "id": "1221f41a-b3e5-4835-9271-fa18d622fb0f",
+      "product_id": "6f9fa841-1d39-4fa7-b248-4094b2a77ca4",
+      "competitor_id": "573a4d5d-0355-47fe-b3c3-ccf619c4e6d6",
+      "price": 112300,
+      "currency": "RUB",
+      "source_url": "https://metal.uralsib.ru/coin/18432",
+      "created_date": "2026-03-17T12:52:51.931Z"
+    },
+    {
+      "id": "5471bdd4-dee9-48fa-9ac3-d56fcd992212",
+      "product_id": "47040809-521c-414c-890d-557463d0c4ad",
+      "competitor_id": "573a4d5d-0355-47fe-b3c3-ccf619c4e6d6",
+      "price": 1351312,
+      "currency": "RUB",
+      "source_url": "https://metal.uralsib.ru/ingot/2",
+      "created_date": "2026-03-17T12:52:52.022Z"
+    },
+    {
+      "id": "c75fa6d6-e9a7-4940-b5a3-2125366be741",
+      "product_id": "47040809-521c-414c-890d-557463d0c4ad",
+      "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+      "price": 1345320,
+      "currency": "RUB",
+      "source_url": "https://coins.rshb.ru/ingots/p/gold-ingot-100/zolotoj-slitok-100-g",
+      "created_date": "2026-03-17T12:52:52.139Z"
+    },
+    {
+      "id": "2abff9ae-55aa-4fc8-a63c-14fc0e782a59",
+      "product_id": "6764e120-5155-481a-a744-ccaf656c3ca5",
+      "competitor_id": "573a4d5d-0355-47fe-b3c3-ccf619c4e6d6",
+      "price": 221200,
+      "currency": "RUB",
+      "source_url": "https://metal.uralsib.ru/coin/18692",
+      "created_date": "2026-03-17T12:52:52.242Z"
+    },
+    {
+      "id": "14da8b7f-646d-4299-a168-d677840580b0",
+      "product_id": "020ccc20-ae95-42c7-861b-b5d685ac9bed",
+      "competitor_id": "573a4d5d-0355-47fe-b3c3-ccf619c4e6d6",
+      "price": 441700,
+      "currency": "RUB",
+      "source_url": "https://metal.uralsib.ru/coin/19052",
+      "created_date": "2026-03-17T12:52:52.293Z"
+    },
+    {
+      "id": "49b5f7a7-dc88-4de4-9a92-b21b64514f22",
+      "product_id": "8a881064-2196-4c92-b8a1-ae63721ba8b8",
+      "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+      "price": 682500,
+      "currency": "RUB",
+      "source_url": "https://coins.rshb.ru/ingots/p/gold-ingot-50/zolotoj-slitok-50-g",
+      "created_date": "2026-03-17T12:52:52.549Z"
+    },
+    {
+      "id": "6ec4c082-060e-41b9-9ed3-62f1497ef8e2",
+      "product_id": "34d2e7d5-9926-4d86-84d0-ebf828ff076c",
+      "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+      "price": 70550,
+      "currency": "RUB",
+      "source_url": "https://coins.rshb.ru/ingots/p/gold-ingot-5/zolotoj-slitok-5-g",
+      "created_date": "2026-03-17T12:52:52.629Z"
+    },
+    {
+      "id": "fbb23998-1f66-4cc5-859a-eb5d67d86e47",
+      "product_id": "2438efb1-7981-4be5-99eb-4179f590b399",
+      "competitor_id": "573a4d5d-0355-47fe-b3c3-ccf619c4e6d6",
+      "price": 3367480,
+      "currency": "RUB",
+      "source_url": "https://metal.uralsib.ru/ingot/12",
+      "created_date": "2026-03-17T12:52:53.135Z"
+    },
+    {
+      "id": "d4c891cb-e2ed-417c-8a93-71712933bbbf",
+      "product_id": "6764e120-5155-481a-a744-ccaf656c3ca5",
+      "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+      "price": 230000,
+      "currency": "RUB",
+      "source_url": "https://coins.rshb.ru/p/5217-0048м/pobedonosec-mmd-100-rub-zoloto-999-00-15-55-ac",
+      "created_date": "2026-03-17T12:52:53.212Z"
+    },
+    {
+      "id": "c7d7b301-fd53-46ec-8604-a36bcbe8b6bb",
+      "product_id": "eecf576c-44b5-418f-a088-c1586dd553e4",
+      "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+      "price": 6660940,
+      "currency": "RUB",
+      "source_url": "https://coins.rshb.ru/ingots/p/gold-ingot-500/zolotoj-slitok-500-g",
+      "created_date": "2026-03-17T12:52:53.343Z"
+    },
+    {
+      "id": "792295b8-1e2b-4697-8ded-b56f2276fa07",
+      "product_id": "8b955aa3-e8b1-4659-9b41-6eae5738ecdf",
+      "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+      "price": 10000,
+      "currency": "RUB",
+      "source_url": "https://coins.rshb.ru/p/5111-0178/georgij-pobedonosec-3-rublja-serebro-31-10-ac",
+      "created_date": "2026-03-17T12:52:53.710Z"
+    },
+    {
+      "id": "44e0a501-55f0-4574-ab64-aa1a021c5abd",
+      "product_id": "020ccc20-ae95-42c7-861b-b5d685ac9bed",
+      "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+      "price": 450000,
+      "currency": "RUB",
+      "source_url": "https://coins.rshb.ru/p/5219-0033с/pobedonosec-spmd-200-rub-zoloto-999-00-31-10-ac",
+      "created_date": "2026-03-17T12:52:53.786Z"
+    },
+    {
+      "id": "0da5cace-e88d-4939-bc96-9d0d67d3ee3c",
+      "product_id": "2c8a6749-ffcc-44fe-a62f-e2d7c27401a3",
+      "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+      "price": 274970,
+      "currency": "RUB",
+      "source_url": "https://coins.rshb.ru/ingots/p/gold-ingot-20/zolotoj-slitok-20-g",
+      "created_date": "2026-03-17T12:52:53.946Z"
+    },
+    {
+      "id": "10b8d045-9abc-496a-8a19-61c59f235635",
+      "product_id": "fa4a74de-cf37-4ea8-b58f-483ff3700fef",
+      "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+      "price": 14640,
+      "currency": "RUB",
+      "source_url": "https://coins.rshb.ru/ingots/p/gold-ingot-1/zolotoj-slitok-1-g",
+      "created_date": "2026-03-17T12:52:54.105Z"
+    },
+    {
+      "id": "e79174be-e141-4bbb-8d44-2a79d53ff424",
+      "product_id": "e1df1e0e-e63b-46aa-9329-c46f3eafc962",
+      "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+      "price": 13308750,
+      "currency": "RUB",
+      "source_url": "https://coins.rshb.ru/ingots/p/gold-ingot-1000/zolotoj-slitok-1-kg",
+      "created_date": "2026-03-17T12:52:54.580Z"
+    },
+    {
+      "id": "a3185201-e24a-4a55-aa72-636acebacf02",
+      "product_id": "6f9fa841-1d39-4fa7-b248-4094b2a77ca4",
+      "competitor_id": "38709361-35e3-46da-8e79-8cd8a82a6a60",
+      "price": 121600,
+      "currency": "RUB",
+      "source_url": "https://coins.rshb.ru/p/5216-0060с/pobedonosec-spmd-50-rub-zoloto-999-00-7-78-ac",
+      "created_date": "2026-03-17T12:52:59.793Z"
+    },
+    {
+      "id": "4397e01e-4b13-4e04-b371-f0a18774c72c",
+      "product_id": "6f9fa841-1d39-4fa7-b248-4094b2a77ca4",
+      "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+      "price": 112000,
+      "currency": "RUB",
+      "source_url": "https://www.lanta.ru/metals/coins/#!coinpopup=27123",
+      "created_date": "2026-03-17T12:53:09.368Z"
+    },
+    {
+      "id": "5f823e80-6d7d-4f25-b006-9cad8174c7d1",
+      "product_id": "6f9fa841-1d39-4fa7-b248-4094b2a77ca4",
+      "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+      "price": 112000,
+      "currency": "RUB",
+      "source_url": "https://www.lanta.ru/metals/coins/#!coinpopup=27123",
+      "created_date": "2026-03-17T12:53:09.368Z"
+    },
+    {
+      "id": "48508b89-5dc7-4b4c-b1bc-901fa9e8714f",
+      "product_id": "6764e120-5155-481a-a744-ccaf656c3ca5",
+      "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+      "price": 221500,
+      "currency": "RUB",
+      "source_url": "https://www.lanta.ru/metals/coins/#!coinpopup=71720",
+      "created_date": "2026-03-17T12:53:09.368Z"
+    },
+    {
+      "id": "66b256eb-bfb6-4d14-8d1b-9fc671092b43",
+      "product_id": "6764e120-5155-481a-a744-ccaf656c3ca5",
+      "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+      "price": 221500,
+      "currency": "RUB",
+      "source_url": "https://www.lanta.ru/metals/coins/#!coinpopup=71720",
+      "created_date": "2026-03-17T12:53:09.368Z"
+    },
+    {
+      "id": "0e8bbcdc-c85d-42dc-be0d-e358c5cd6dbc",
+      "product_id": "020ccc20-ae95-42c7-861b-b5d685ac9bed",
+      "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+      "price": 440500,
+      "currency": "RUB",
+      "source_url": "https://www.lanta.ru/metals/coins/#!coinpopup=69916",
+      "created_date": "2026-03-17T12:53:09.368Z"
+    },
+    {
+      "id": "ad47f180-a081-4e61-97db-fb53972e3a88",
+      "product_id": "020ccc20-ae95-42c7-861b-b5d685ac9bed",
+      "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+      "price": 440500,
+      "currency": "RUB",
+      "source_url": "https://www.lanta.ru/metals/coins/#!coinpopup=69916",
+      "created_date": "2026-03-17T12:53:09.368Z"
+    },
+    {
+      "id": "755a1317-e73b-465f-84b3-e9f6dd2c6528",
+      "product_id": "8b955aa3-e8b1-4659-9b41-6eae5738ecdf",
+      "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+      "price": 9300,
+      "currency": "RUB",
+      "source_url": "https://www.lanta.ru/metals/coins/#!coinpopup=27413",
+      "created_date": "2026-03-17T12:53:09.368Z"
+    },
+    {
+      "id": "1411323f-da12-48ca-a53f-85d9aa6ebc08",
+      "product_id": "8b955aa3-e8b1-4659-9b41-6eae5738ecdf",
+      "competitor_id": "195cfed1-2f55-435c-9241-b697ed3e2373",
+      "price": 9300,
+      "currency": "RUB",
+      "source_url": "https://www.lanta.ru/metals/coins/#!coinpopup=27413",
+      "created_date": "2026-03-17T12:53:09.368Z"
+    }
+  ],
+  "alerts": [],
+  "settings": {
+    "default_currency": "RUB",
+    "email_alerts": true,
+    "dashboard_alerts": true,
+    "alert_price_drop_pct": "5",
+    "default_update_frequency": "daily",
+    "company_name": "ТСБанк Монеты"
+  }
+}
